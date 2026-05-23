@@ -3,17 +3,12 @@
 
 > Predicting customer churn using behavioral analytics, relationship signals, financial indicators, digital engagement, and business-cost optimization.
 
----
+# Team Name: ChurnSight
 
-# Team
-
-**Team Name:** ChurnSight
 **Team Members:**
 - Manya Singh (Team Leader)
 - Arikta Das
 - Krishita Gupta
-
----
 
 # Project Overview
 
@@ -31,8 +26,6 @@ The solution combines:
 - Business Cost Minimization
 
 The final objective was not only to maximize predictive performance but also to optimize business outcomes.
-
----
 
 # Problem Statement
 
@@ -55,8 +48,6 @@ churn
 1 → Customer Churned
 ```
 
----
-
 # Dataset Information
 
 ## Training Dataset
@@ -70,8 +61,6 @@ Contains:
 - 8,101 customer records
 - Target variable included (`churn`)
 
----
-
 ## Test Dataset
 
 ```text
@@ -82,8 +71,6 @@ Contains:
 
 - 2,026 customer records
 - Target excluded
-
----
 
 ## Dataset Categories
 
@@ -104,14 +91,12 @@ Total Features:
 97
 ```
 
----
-
 # Project Pipeline
 
 ```text
 Data Loading
      ↓
-EDA
+    EDA
      ↓
 Missing Value Treatment
      ↓
@@ -131,8 +116,6 @@ Business Evaluation
      ↓
 Final Submission
 ```
-
----
 
 # Exploratory Data Analysis
 
@@ -155,8 +138,6 @@ was treated as:
 - Missing indicator feature
 - Missing values filled separately
 
----
-
 ### Distribution Analysis
 
 Generated:
@@ -177,8 +158,6 @@ eda_categorical_churn.png
 eda_correlation_heatmap.png
 ```
 
----
-
 # Feature Engineering
 
 Custom business-oriented features were created.
@@ -189,15 +168,11 @@ Custom business-oriented features were created.
 app_rating_missing
 ```
 
----
-
 ## Product Breadth
 
 ```python
 product_count
 ```
-
----
 
 ## Digital Engagement
 
@@ -205,8 +180,6 @@ product_count
 total_login_count
 digital_txn_per_login
 ```
-
----
 
 ## Complaint Intensity
 
@@ -216,15 +189,11 @@ escalation_ratio
 complaints_per_tenure
 ```
 
----
-
 ## Payment Stress
 
 ```python
 emi_stress
 ```
-
----
 
 ## Transaction Behaviour
 
@@ -232,23 +201,17 @@ emi_stress
 txn_per_month
 ```
 
----
-
 ## Balance Health
 
 ```python
 balance_to_income_ratio
 ```
 
----
-
 ## Credit Trend
 
 ```python
 credit_util_trend
 ```
-
----
 
 # Data Leakage Prevention
 
@@ -268,8 +231,6 @@ credit_card_flag
 customer_id
 ```
 
----
-
 # Modeling Approach
 
 ## Ensemble Architecture
@@ -287,8 +248,6 @@ Purpose:
 - Fast convergence
 - Robust regularization
 
----
-
 ### Model 2
 
 ```text
@@ -301,7 +260,6 @@ Purpose:
 - Diverse decision boundaries
 - Variance reduction
 
----
 
 ## Final Prediction
 
@@ -313,8 +271,6 @@ Final Probability
 +
 0.3 × RandomForest
 ```
-
----
 
 # Validation Strategy
 
@@ -330,7 +286,6 @@ Why:
 - Preserve churn distribution
 - Reliable OOF estimates
 
----
 
 # Evaluation Metrics
 
@@ -340,15 +295,11 @@ Why:
 PR-AUC
 ```
 
----
-
 ## Secondary Metric
 
 ```text
 F1 Score (Positive Class)
 ```
-
----
 
 ## Business Metric
 
@@ -364,8 +315,6 @@ False Positive Cost:
 ₹500
 ```
 
----
-
 # Final Results
 
 | Metric | Value |
@@ -375,8 +324,6 @@ False Positive Cost:
 | Optimal Threshold | 0.16 |
 | Estimated Cost | ₹136,500 |
 | Test Churn Rate | ~16.2% |
-
----
 
 # Business Summary
 
@@ -396,8 +343,6 @@ Estimated Cost:
 
 The optimized threshold minimizes business loss while preserving recall.
 
----
-
 # Top Churn Drivers
 
 Key signals identified:
@@ -413,8 +358,6 @@ Key signals identified:
 9. branch_visit_count
 10. relationship_manager_interaction_count
 
----
-
 # Repository Structure
 
 ```text
@@ -423,18 +366,10 @@ ChurnSight/
 ├── README.md
 
 ├── data/
-│   ├── raw/
-│   └── processed/
+│   ├── ChurnZero_dataset_v1.csv
+│   └── ChurnZero_test_v1.csv
 
-├── notebooks/
-│   └── ChurnZero_ChurnSight_Code.ipynb
-
-├── src/
-│   ├── feature_engineering.py
-│   ├── train_cv.py
-│   ├── threshold_optimization.py
-│   ├── inference.py
-│   └── utils.py
+├── ChurnZero_ChurnSight_Code.ipynb
 
 ├── outputs/
 │   ├── eda_churn_distribution.png
@@ -443,25 +378,18 @@ ChurnSight/
 │   ├── pr_curve.png
 │   └── threshold_cost_curve.png
 
-├── submissions/
-│   └── ChurnZero_ChurnSight_Predictions.csv
-
-├── presentation/
-│   └── ChurnZero_ChurnSight_Presentation.pptx
+├── ChurnZero_ChurnSight_Predictions.csv
 
 ├── requirements.txt
 
-└── LICENSE
 ```
-
----
 
 # Installation
 
 Clone repository:
 
 ```bash
-git clone <repository-url>
+git clone https://https://github.com/ariktadas144/ChurnSIght_ChurnZero
 ```
 
 Install dependencies:
@@ -482,8 +410,6 @@ Open:
 notebooks/ChurnZero_ChurnSight_Code.ipynb
 ```
 
----
-
 # Requirements
 
 ```text
@@ -501,8 +427,6 @@ Install:
 pip install -r requirements.txt
 ```
 
----
-
 # Reproducibility
 
 Random seeds used:
@@ -516,5 +440,3 @@ Validation:
 ```text
 5 Fold Stratified CV
 ```
-
----

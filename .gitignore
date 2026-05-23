@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Notebook
+.ipynb_checkpoints/
+
+# Data
+data/processed/
+
+# OS
+.DS_Store
+
+# Environment
+venv/
+.env
+
+# Outputs
+*.png
+
+# Model files
+*.pkl
+*.joblib
